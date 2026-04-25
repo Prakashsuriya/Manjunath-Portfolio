@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap');
+
+:root {
+  --bg-dark: #1C1C1E;
+  --bg-light: #F0EDE8;
+  --bg-gray: #E8E4DE;
+  --text-dark: #1A1A1A;
+  --text-light: #F0EDE8;
+  --accent: #E85D26;
+  --border-color: #D5D0C8;
+  --border-dark: #2E2E30;
+  --grid-gap: #C8C4BC;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Syne', sans-serif;
+}
+
+/* Base styles for containers */
+.container {
+  width: 100%;
+}
+
+.section {
+  padding: 4rem 2.5rem;
+  position: relative;
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+.sec-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.sec-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.sec-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--text-dark);
+}
+
+.sec-line {
+  flex: 1;
+  height: 1px;
+  background: var(--border-color);
+  margin-left: 0.5rem;
+}
+
+/* Utilities */
+.pill {
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--bg-dark);
+  color: var(--bg-light);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.dark-bg {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.dark-bg .sec-title {
+  color: var(--text-light);
+}
+
+.dark-bg .sec-line {
+  background: var(--border-dark);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
