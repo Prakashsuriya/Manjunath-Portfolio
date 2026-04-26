@@ -25,7 +25,7 @@ export default function Skills() {
         <div className="sec-line" style={{ background: 'var(--grid-gap)' }}></div>
       </motion.div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1px', background: 'var(--grid-gap)', border: '1px solid var(--grid-gap)' }}>
+      <div className="grid-cards" style={{ background: 'var(--grid-gap)', border: '1px solid var(--grid-gap)' }}>
         {skills.map((sk, index) => (
            <SkillCard key={index} skill={sk} index={index} />
         ))}
@@ -46,9 +46,9 @@ function SkillCard({ skill, index }) {
       transition={{ duration: 0.5, delay: index * 0.1 }}
       onHoverStart={() => setIsHovered(true)}
       onHoverEnd={() => setIsHovered(false)}
+      className="skill-card"
       style={{ 
         background: isHovered ? 'var(--bg-dark)' : 'var(--bg-light)', 
-        padding: '2rem 1.8rem', 
         transition: 'background 0.3s ease, transform 0.2s ease',
         display: 'flex',
         flexDirection: 'column'

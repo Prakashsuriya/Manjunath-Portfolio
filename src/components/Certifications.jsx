@@ -21,7 +21,7 @@ export default function Certifications() {
         <div className="sec-line"></div>
       </motion.div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1px', background: 'var(--border-dark)', border: '1px solid var(--border-dark)' }}>
+      <div className="grid-cards" style={{ background: 'var(--border-dark)', border: '1px solid var(--border-dark)' }}>
         {certs.map((cert, index) => (
           <motion.div 
             key={index}
@@ -30,9 +30,9 @@ export default function Certifications() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.4, delay: index * 0.1 }}
             whileHover={{ backgroundColor: '#252527', x: 5 }}
+            className="cert-card"
             style={{ 
               background: 'var(--bg-dark)', 
-              padding: '1.6rem 2rem', 
               display: 'flex', 
               alignItems: 'center', 
               gap: '1.2rem',

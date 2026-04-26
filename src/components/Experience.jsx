@@ -32,17 +32,13 @@ export default function Experience() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
             whileHover={{ backgroundColor: 'var(--bg-gray)' }}
+            className="experience-card"
             style={{ 
               background: 'var(--bg-light)', 
-              padding: '1.6rem 2rem', 
-              display: 'grid', 
-              gridTemplateColumns: 'minmax(90px, auto) 1fr', 
-              gap: '1.5rem', 
-              alignItems: 'start',
               transition: 'background 0.3s ease'
             }}
           >
-            <div style={{ textAlign: 'right' }}>
+            <div className="experience-company-year">
               <div style={{ fontSize: '0.65rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--accent)', fontWeight: 600, marginBottom: '3px' }}>{xp.co}</div>
               <div style={{ fontSize: '0.75rem', color: '#888' }}>{xp.yr}</div>
             </div>

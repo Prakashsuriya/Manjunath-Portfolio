@@ -77,6 +77,12 @@ h1, h2, h3, h4, h5, h6 {
   margin-left: 0.5rem;
 }
 
+@media (max-width: 480px) {
+  .sec-title {
+    font-size: 1.5rem;
+  }
+}
+
 /* Utilities */
 .pill {
   font-size: 0.65rem;
@@ -105,4 +111,105 @@ h1, h2, h3, h4, h5, h6 {
   background: rgba(255, 255, 255, 0.4);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Classes for Components */
+
+/* Hero */
+.hero-container {
+  padding: 3.5rem 2.5rem 3rem;
+}
+.hero-title {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+}
+.hero-stats-grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) auto;
+  gap: 2rem;
+  align-items: end;
+}
+.hero-stats-items {
+  justify-content: flex-end;
+}
+@media (max-width: 768px) {
+  .hero-container {
+    padding: 5rem 1.5rem 2rem;
+  }
+  .hero-stats-grid {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 1.5rem;
+  }
+  .hero-stats-items {
+    justify-content: flex-start;
+  }
+}
+
+/* Experience */
+.experience-card {
+  padding: 1.6rem 2rem;
+  display: grid;
+  grid-template-columns: minmax(90px, auto) 1fr;
+  gap: 1.5rem;
+}
+.experience-company-year {
+  text-align: right;
+}
+@media (max-width: 768px) {
+  .experience-card {
+    padding: 1.2rem 1.2rem;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .experience-company-year {
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+/* Skills & Certifications */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1px;
+}
+.skill-card {
+  padding: 2rem 1.8rem;
+}
+.cert-card {
+  padding: 1.6rem 2rem;
+}
+@media (max-width: 768px) {
+  .skill-card {
+    padding: 1.5rem 1.2rem;
+  }
+  .cert-card {
+    padding: 1.2rem 1.2rem;
+  }
+}
+
+/* Footer */
+.footer-container {
+  padding: 2.5rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-content {
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 2rem 1.5rem;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  .footer-content {
+    text-align: center;
+  }
 }

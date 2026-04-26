@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
-    <footer style={{ background: 'var(--accent)', padding: '2.5rem 2.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', position: 'relative', zIndex: 10 }}>
-      <div>
+    <footer className="footer-container" style={{ background: 'var(--accent)', position: 'relative', zIndex: 10 }}>
+      <div className="footer-content">
         <div style={{ fontFamily: 'Syne, sans-serif', fontSize: '1.2rem', fontWeight: 800, color: '#fff', letterSpacing: '-0.01em', marginBottom: '4px' }}>
           Manjunath Rajendran
         </div>
